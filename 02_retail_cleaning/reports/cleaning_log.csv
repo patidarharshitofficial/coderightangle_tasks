@@ -1,0 +1,11 @@
+Problem,Rows,Action
+Country aliases,5350,"Normalize spaces, case and UK code"
+Currency prefixes,4721,Strip GBP symbol
+Day-first date,6069,Parse explicit D/M/Y layout
+Unusable fields,0,Exclude unparseable or incomplete line
+Duplicate line,500,Keep first normalized copy
+Missing buyer,15627,Exclude from customer analysis
+Return or adjustment,681,Exclude from gross purchases
+Nonpositive price,3,Exclude zero and negative prices
+Missing product name,0,Label unknown where code exists
+Quantity outside IQR fences,1699,Retain and flag for review

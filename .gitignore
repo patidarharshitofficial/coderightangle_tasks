@@ -1,0 +1,5 @@
+02_retail_cleaning/data/
+03_customer_segments/data/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
